@@ -15,8 +15,8 @@
 
 | Metric | Result |
 |---|---:|
-| Total Test Cases Executed | 6 |
-| Passed | 6 |
+| Total Test Cases Executed | 7 |
+| Passed | 7 |
 | Failed | 0 |
 | Blocked | 0 |
 | Pass Rate | 100% |
@@ -31,6 +31,7 @@
 | TC05 | Incorrect username, valid password | Username and password do not match | PASS |
 | TC06 | Valid username, empty password | Password is required | PASS |
 | TC07 | Empty username, valid password | Username is required | PASS |
+| TC08 | Valid username, valid password | Successful login, redirected to Products view | PASS |
 
 ## 4. Overall Conclusion
 

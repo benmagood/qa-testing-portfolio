@@ -118,3 +118,34 @@
 - A username validation error is displayed.
 - User remains on the login page.
 - Access to the inventory page is denied.
+
+# TC08 – Successful Login with Valid Credentials
+
+**Module:** Login / Authentication  
+**Test Type:** Positive Functional Testing  
+**Priority:** High
+
+### Preconditions
+1. SauceDemo application is accessible and functioning.
+2. User has an active, unlocked account.
+
+### Test Data
+- Username: `standard_user`
+- Password: `secret_sauce`
+
+### Steps to Execute
+1. Navigate to the SauceDemo login page.
+2. Enter the valid username.
+3. Enter the valid password.
+4. Click the Login button.
+5. Observe the resulting page.
+
+### Expected Result
+1. The application should authenticate the user successfully.
+2. The user should be redirected to the Products page.
+3. The Products page should display the expected heading and product listings.
+
+### Actual Result
+The login was successful. The application redirected the user to the Products page, where the Products heading and product listings were displayed correctly.
+
+**Status: PASS**
